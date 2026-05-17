@@ -28,8 +28,8 @@ modules:
       - -DCMAKE_BUILD_TYPE=Release
     sources:
       - type: archive
-        url: https://github.com/Kistler-Group/sdbus-cpp/archive/refs/tags/v2.2.1.tar.gz
-        sha256: da69a0104beb6e51415a59f1571a47beb1eacc65cc6027b250eb1cf13ff4f802
+        url: https://github.com/Kistler-Group/sdbus-cpp/archive/refs/tags/v2.3.0.tar.gz
+        sha256: 8c01d28fa7b1a973d7a9cfdfd65480e733a52172506eaa1fea225b681590fe3c
         x-checker-data:
           type: anitya
           project-id: 70626
